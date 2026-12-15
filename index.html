@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Saroja Nemmaluri | Software Engineer</title>
+<meta name="description" content="Saroja Nemmaluri, software engineer working on CI/CD, CRM integrations and recruiting automation.">
+<link rel="stylesheet" href="styles.css">
+<script defer src="site.js">
+</script>
+</head>
+<body>
+<a href="#work" class="skip">Skip to projects</a>
+<main>
+<div class="hero" id="home">
+<header>
+<a class="brand" href="#home">Saroja.</a>
+<button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+<nav id="links" aria-label="Main">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#work">Projects</a>
+<a href="#experience">Experience</a>
+<a href="#education">Credentials</a>
+</nav>
+<a class="contact-button" href="#contact">Let’s talk ↗</a>
+</header>
+<div class="copy">
+<h1>Hi, I’m Saroja.<br>Software Engineer</h1>
+<p>I build deployment pipelines, connect CRM tools and automate recruiting workflows.</p>
+<div class="actions">
+<a href="#work">View my work</a>
+<a href="#contact">Contact me</a>
+</div>
+</div>
+<div id="art">
+<img id="face" src="assets/portrait.png" width="1374" height="1145" style="height:auto" alt="Illustration of Saroja wearing headphones at her laptop">
+<svg aria-hidden="true" id="eyes" viewBox="0 0 1374 1145">
+<defs>
+<linearGradient id="lid" x2="0" y2="1">
+<stop stop-color="#d38a65"/>
+<stop offset="1" stop-color="#ffbf99"/>
+</linearGradient>
+</defs>
+<g fill="url(#lid)">
+<path d="M790 322Q851 288 887 349Q846 370 790 322M946 361Q968 319 1017 346Q997 389 946 361"/>
+<path fill="#32160e" d="M790 322Q835 348 885 347Q832 358 790 322M947 360Q980 370 1016 345Q984 381 947 360"/>
+</g>
+</svg>
+</div>
+</div>
+<section id="about">
+<div id="pendulum">
+<img id="badge" alt="Saroja Nemmaluri, Software Engineer" src="assets/badge.png">
+</div>
+<div>
+<h2>About me</h2>
+<p>I’m a software engineer at TechieG in Hyderabad. I build tools that help teams ship software and manage recruiting workflows.</p>
+<h3>My toolkit</h3>
+<div id="skills">
+<span>Harness</span>
+<span>Docker</span>
+<span>Kubernetes</span>
+<span>HubSpot</span>
+<span>Python</span>
+<span>Azure</span>
+</div>
+</div>
+</section>
+<section id="work">
+<h2>Selected work</h2>
+<div class="grid">
+<article class="project">
+<figure>
+<svg class="diagram" viewBox="0 0 300 220" role="img" aria-label="Build, security check and deployment" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+
+<path opacity=".32" stroke-width="1.5" d="M25 16v24m-12-12h24m237-12v24m-12-12h24M25 180v24m-12-12h24m237-12v24m-12-12h24"/>
+<g class="orbit" stroke-width="1.2" stroke-dasharray="5 5"><path d="M73 52a96 96 0 0 1 154 0M73 168a96 96 0 0 0 154 0"/></g>
+<path stroke-width="4" d="M53 110H247"/>
+<path class="signal" d="M53 110H247" pathLength="100"/>
+<g class="stage" style="--delay:0s"><circle cx="53" cy="110" r="36" fill="white"/></g><g class="stage" style="--delay:1.1s"><circle cx="150" cy="110" r="36" fill="white"/></g><g class="stage" style="--delay:2.2s"><circle cx="247" cy="110" r="36" fill="white"/></g>
+<g stroke="#28282a">
+<path d="M35 100l18-10 18 10v20l-18 10-18-10zM35 100l18 10 18-10M53 110v20M43 96l18 10v19M48 93l18 10v19"/>
+<path d="M150 90q8 7 18 8v11q-1 14-18 23-17-9-18-23V98q10-1 18-8Z"/>
+<path class="tick" stroke="#e31b11" stroke-width="4" pathLength="1" d="M142 110l6 6 11-13"/>
+</g>
+<g class="rocket" fill="#252528" stroke="none"><path d="M236 113q9-22 30-23-2 22-23 30l-3-4zM242 104q-10-3-15 7l11 1M251 116l1 12q9-6 6-17"/><circle cx="255" cy="101" r="3" fill="white"/><path fill="currentColor" d="M238 119l-4 8-8 3 4-9z"/></g>
+</svg>
+</figure>
+<h3>CI/CD pipeline</h3>
+<p>I built a Harness pipeline with Docker images, security checks, approvals and rolling Kubernetes deployments.</p>
+<details>
+<summary>
+<b class="more">See more</b>
+<b class="less">See less</b>
+</summary>
+<p>The pipeline runs security tests and pauses for approval before promotion. Kubernetes rolls out the new version gradually to keep the application available.</p>
+</details>
+</article>
+<article class="project">
+<figure>
+<svg class="diagram" viewBox="0 0 300 220" role="img" aria-label="HubSpot events route to three agents" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+
+<circle cx="86" cy="110" r="72" class="orbit" stroke-width="1.5" stroke-dasharray="35 16 60 115"/>
+<circle cx="86" cy="110" r="62" opacity=".2" stroke-width="4" stroke-dasharray="63 34"/>
+<g style="--delay:0s">
+<path d="M134 110H178V42H222"/>
+<path class="event" d="M134 110H178V42H222" pathLength="100"/>
+<g class="agent"><circle cx="246" cy="42" r="25" fill="white"/><circle cx="246" cy="37" r="6" fill="#242426" stroke="none"/><path d="M235 53v-2a11 8 0 0 1 22 0v2q-11 7-22 0" fill="#242426" stroke="none"/></g></g><g style="--delay:1.25s">
+<path d="M134 110H178V110H222"/>
+<path class="event" d="M134 110H178V110H222" pathLength="100"/>
+<g class="agent"><circle cx="246" cy="110" r="25" fill="white"/><circle cx="246" cy="105" r="6" fill="#242426" stroke="none"/><path d="M235 121v-2a11 8 0 0 1 22 0v2q-11 7-22 0" fill="#242426" stroke="none"/></g></g><g style="--delay:2.5s">
+<path d="M134 110H178V178H222"/>
+<path class="event" d="M134 110H178V178H222" pathLength="100"/>
+<g class="agent"><circle cx="246" cy="178" r="25" fill="white"/><circle cx="246" cy="173" r="6" fill="#242426" stroke="none"/><path d="M235 189v-2a11 8 0 0 1 22 0v2q-11 7-22 0" fill="#242426" stroke="none"/></g></g>
+<circle cx="178" cy="110" r="4" fill="currentColor"/>
+<circle cx="86" cy="110" r="49" stroke="none" fill="#ff501c"/>
+<g stroke="white" stroke-width="5"><circle cx="96" cy="114" r="13"/><path d="M96 100V85M86 105L64 87M86 124L74 137"/><g fill="white"><circle cx="96" cy="84" r="3"/><circle cx="64" cy="87" r="4"/><circle cx="74" cy="137" r="3"/></g></g>
+</svg>
+</figure>
+<h3>LQABR · HubSpot</h3>
+<p>I connected HubSpot events to the agent gateway and built the lead generation interface.</p>
+<details>
+<summary>
+<b class="more">See more</b>
+<b class="less">See less</b>
+</summary>
+<p>The gateway routes each CRM event to the appropriate agent automatically. I also developed the interface for the lead generation project.</p>
+</details>
+</article>
+<article class="project">
+<figure>
+<svg class="diagram" viewBox="0 0 300 220" role="img" aria-label="CEIPAL job record update in progress" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+
+<g transform="translate(150 119) rotate(-10) skewX(9) translate(-150 -119)">
+<rect x="44" y="67" width="219" height="124" rx="10" fill="#e3b8aa" opacity=".55" stroke="none"/>
+<rect x="41" y="59" width="219" height="124" rx="10" stroke="#cfafa4" fill="white"/>
+<path fill="currentColor" d="M41 81V68q0-9 9-9h201q9 0 9 9v13z"/>
+<path d="M54 70h1m10 0h1m10 0h1" stroke="white" stroke-width="6"/>
+<rect x="53" y="93" width="195" height="78" stroke="#e7cbc2" stroke-width="1"/>
+<path d="M53 112H248M53 132H248M53 152H248M122 93V171M187 93V171" stroke="#e7cbc2" stroke-width="1"/>
+<rect class="scan" x="53" y="93" width="195" height="19" fill="#ff6949" opacity=".25" stroke="none"/>
+<path class="confirm" d="M203 141l8 7 16-16" pathLength="1" stroke-width="5"/>
+</g>
+<rect x="174" y="7" width="119" height="28" rx="9" fill="#d6190d" stroke="none"/>
+<text x="233" y="26" fill="white" stroke="none" font-family="Arial,sans-serif" font-size="16" font-weight="bold" text-anchor="middle">In progress</text>
+</svg>
+</figure>
+<h3>CEIPAL automation</h3>
+<p>I’m using Playwright to complete job records, import Prime-Time jobs and flag status mismatches.</p>
+<details>
+<summary>
+<b class="more">See more</b>
+<b class="less">See less</b>
+</summary>
+<p>I’m building a review screen that retrieves missing job details from the VMS. For Prime-Time imports, Playwright prepares the spreadsheet for CSV import, maps fields and checks whether to update an existing job or create one. I’m also adding email alerts for administrators when job statuses differ between the VMS and CEIPAL.</p>
+</details>
+</article>
+</div>
+</section>
+<section id="experience">
+<h2>Experience</h2>
+<div class="jobs">
+<article>
+<h3>Software Engineer</h3>
+<strong>TechieG</strong>
+<p>I build CI/CD pipelines, connect HubSpot to agent workflows and develop tools for recruiting teams.</p>
+</article>
+<article>
+<h3>Junior Power BI Developer</h3>
+<strong>TEK NINJAS</strong>
+<p>I worked with Power BI to turn data into reports and dashboards.</p>
+</article>
+</div>
+</section>
+<section id="education">
+<div>
+<h2>Education</h2>
+<dl>
+<dt>Master’s in Data Science</dt>
+<dd>CHRIST University, Pune – Lavasa</dd>
+</dl>
+</div>
+<div>
+<h2>Certifications</h2>
+<ul class="certs">
+<li>Harness Certified Continuous Integration Developer</li>
+<li>Harness Certified Continuous Delivery &amp; GitOps Developer</li>
+<li>Harness Certified Continuous Integration – Administrator</li>
+<li>Harness Certified Continuous Delivery &amp; GitOps Administrator</li>
+<li>Claude Certified Architect</li>
+</ul>
+</div>
+</section>
+<footer id="contact">
+<h2>Let’s connect</h2>
+<a href="mailto:js.saroja21@gmail.com">js.saroja21@gmail.com</a>
+<a href="https://www.linkedin.com/in/nemmaluri-jyothi-sai-saroja/">LinkedIn ↗</a>
+</footer>
+</main>
+
+</body>
+</html>
